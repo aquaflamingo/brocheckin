@@ -1,550 +1,1200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>brocheck.in: Check In On The Men In Your Life</title>
-<meta name="description" content="20 concrete scripts to check in on the men in your life. A lightweight tool to break the silence around male loneliness.">
-<meta name="theme-color" content="#2f5233">
-<link rel="canonical" href="https://brocheck.in/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5233'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial, sans-serif'%3E%F0%9F%A4%9D%3C/text%3E%3C/svg%3E">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>brocheck.in: Check In On The Men In Your Life</title>
+    <meta
+      name="description"
+      content="20 concrete scripts to check in on the men in your life. A lightweight tool to break the silence around male loneliness."
+    />
+    <meta name="theme-color" content="#2f5233" />
+    <link rel="canonical" href="https://brocheck.in/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5233'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial, sans-serif'%3E%F0%9F%A4%9D%3C/text%3E%3C/svg%3E"
+    />
 
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="brocheck.in">
-<meta property="og:title" content="brocheck.in: Check In On The Men In Your Life">
-<meta property="og:description" content="20 concrete scripts to check in on the men in your life. A lightweight tool to break the silence around male loneliness.">
-<meta property="og:url" content="https://brocheck.in/">
-<meta property="og:image" content="https://brocheck.in/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="brocheck.in: Check In On The Men In Your Life">
-<meta name="twitter:description" content="20 concrete scripts to check in on the men in your life.">
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="brocheck.in" />
+    <meta
+      property="og:title"
+      content="brocheck.in: Check In On The Men In Your Life"
+    />
+    <meta
+      property="og:description"
+      content="20 concrete scripts to check in on the men in your life. A lightweight tool to break the silence around male loneliness."
+    />
+    <meta property="og:url" content="https://brocheck.in/" />
+    <meta property="og:image" content="https://brocheck.in/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="brocheck.in: Check In On The Men In Your Life"
+    />
+    <meta
+      name="twitter:description"
+      content="20 concrete scripts to check in on the men in your life."
+    />
 
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#faf9f6;
-  --text-dark:#1e293b;
-  --text-light:#64748b;
-  --primary:#2f5233;
-  --primary-light:#edf4ee;
-  --crimson:#991b1b;
-  --crimson-bg:#fef2f2;
-  --radius:12px;
-  --radius-sm:8px;
-  --shadow:0 1px 3px rgba(0,0,0,0.06),0 1px 2px rgba(0,0,0,0.04);
-  --shadow-md:0 4px 12px rgba(0,0,0,0.08);
-  --shadow-lg:0 8px 30px rgba(0,0,0,0.1);
-  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;
-  --transition:200ms ease;
-}
-html{font-size:16px;scroll-behavior:smooth}
-body{
-  font-family:var(--font);
-  line-height:1.6;
-  color:var(--text-dark);
-  background:var(--bg);
-  -webkit-font-smoothing:antialiased;
-  -moz-osx-font-smoothing:grayscale;
-}
-.container{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --bg: #faf9f6;
+        --text-dark: #1e293b;
+        --text-light: #64748b;
+        --primary: #2f5233;
+        --primary-light: #edf4ee;
+        --crimson: #991b1b;
+        --crimson-bg: #fef2f2;
+        --radius: 12px;
+        --radius-sm: 8px;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+        --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+        --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.1);
+        --font:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+          Cantarell, sans-serif;
+        --transition: 200ms ease;
+      }
+      html {
+        font-size: 16px;
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--font);
+        line-height: 1.6;
+        color: var(--text-dark);
+        background: var(--bg);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .container {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1.25rem;
+      }
 
-a:focus-visible,button:focus-visible,.script-box:focus-visible{
-  outline:2.5px solid var(--primary);outline-offset:2px;
-}
+      a:focus-visible,
+      button:focus-visible,
+      .script-box:focus-visible {
+        outline: 2.5px solid var(--primary);
+        outline-offset: 2px;
+      }
 
-/* Header */
-header{
-  padding:1rem 0;
-  border-bottom:1px solid rgba(0,0,0,0.05);
-  background:rgba(250,249,246,0.85);
-  -webkit-backdrop-filter:blur(12px);
-  backdrop-filter:blur(12px);
-  position:sticky;top:0;z-index:50;
-}
-header .container{
-  display:flex;align-items:center;justify-content:space-between;
-  gap:0.75rem;
-}
-.logo{
-  font-size:1.125rem;font-weight:700;color:var(--primary);
-  letter-spacing:-0.01em;text-decoration:none;
-}
-.logo span{color:var(--text-light);font-weight:400}
-.header-links{display:flex;align-items:center;gap:0.5rem}
-.tagline-badge{
-  font-size:0.75rem;color:var(--text-light);
-  background:rgba(0,0,0,0.04);padding:0.25rem 0.75rem;
-  border-radius:100px;font-weight:500;letter-spacing:0.01em;
-  text-decoration:none;transition:color var(--transition),background var(--transition);
-  border:none;cursor:pointer;font-family:var(--font);
-}
-.tagline-badge:hover{color:var(--primary);background:rgba(47,82,51,0.08)}
+      /* Header */
+      header {
+        padding: 1rem 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        background: rgba(250, 249, 246, 0.85);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+        position: sticky;
+        top: 0;
+        z-index: 50;
+      }
+      header .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+      .logo {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--primary);
+        letter-spacing: -0.01em;
+        text-decoration: none;
+      }
+      .logo span {
+        color: var(--text-light);
+        font-weight: 400;
+      }
+      .header-links {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .tagline-badge {
+        font-size: 0.75rem;
+        color: var(--text-light);
+        background: rgba(0, 0, 0, 0.04);
+        padding: 0.25rem 0.75rem;
+        border-radius: 100px;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        text-decoration: none;
+        transition:
+          color var(--transition),
+          background var(--transition);
+        border: none;
+        cursor: pointer;
+        font-family: var(--font);
+      }
+      .tagline-badge:hover {
+        color: var(--primary);
+        background: rgba(47, 82, 51, 0.08);
+      }
 
-/* Hero */
-.hero{padding:3.5rem 0 2.5rem;text-align:center}
-.hero h1{
-  font-size:clamp(2.25rem,6vw,3.75rem);
-  font-weight:800;letter-spacing:-0.03em;
-  line-height:1.1;color:var(--text-dark);
-  margin-bottom:1rem;
-}
-.hero h1 span{color:var(--primary)}
-.hero-sub{
-  font-size:1.125rem;color:var(--text-light);
-  max-width:640px;margin:0 auto 2rem;
-  line-height:1.6;
-}
+      /* Hero */
+      .hero {
+        padding: 3.5rem 0 2.5rem;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: clamp(2.25rem, 6vw, 3.75rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        color: var(--text-dark);
+        margin-bottom: 1rem;
+      }
+      .hero h1 span {
+        color: var(--primary);
+      }
+      .hero-sub {
+        font-size: 1.125rem;
+        color: var(--text-light);
+        max-width: 640px;
+        margin: 0 auto 2rem;
+        line-height: 1.6;
+      }
 
-/* Stats Module */
-.stats-module{
-  max-width:680px;margin:0 auto;
-  border:1.5px solid var(--crimson);
-  border-radius:var(--radius);
-  padding:1.25rem 1.5rem;
-  background:var(--crimson-bg);
-  display:flex;gap:0.875rem;align-items:flex-start;
-  text-align:left;
-}
-.stats-module svg{flex-shrink:0;margin-top:2px;color:var(--crimson)}
-.stats-module p{
-  font-size:0.9375rem;color:var(--crimson);line-height:1.6;
-  font-weight:450;
-}
-.stats-module strong{font-weight:600}
-.stats-module .src{display:block;margin-top:0.5rem;font-size:0.8125rem;font-weight:500}
-.stats-module .src a{color:var(--crimson);text-decoration:underline}
+      /* Stats Module */
+      .stats-module {
+        max-width: 680px;
+        margin: 0 auto;
+        border: 1.5px solid var(--crimson);
+        border-radius: var(--radius);
+        padding: 1.25rem 1.5rem;
+        background: var(--crimson-bg);
+        display: flex;
+        gap: 0.875rem;
+        align-items: flex-start;
+        text-align: left;
+      }
+      .stats-module svg {
+        flex-shrink: 0;
+        margin-top: 2px;
+        color: var(--crimson);
+      }
+      .stats-module p {
+        font-size: 0.9375rem;
+        color: var(--crimson);
+        line-height: 1.6;
+        font-weight: 450;
+      }
+      .stats-module strong {
+        font-weight: 600;
+      }
+      .stats-module .src {
+        display: block;
+        margin-top: 0.5rem;
+        font-size: 0.8125rem;
+        font-weight: 500;
+      }
+      .stats-module .src a {
+        color: var(--crimson);
+        text-decoration: underline;
+      }
 
-/* Stat Strip */
-.stat-strip{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:1rem;
-  max-width:680px;margin:0 auto 0.75rem;
-}
-@media(max-width:480px){.stat-strip{grid-template-columns:1fr;gap:0.75rem}}
-.stat-item{
-  background:#fff;border-radius:var(--radius);
-  box-shadow:var(--shadow);padding:1.25rem 1rem;
-  text-align:center;
-}
-.stat-num{
-  display:block;font-size:1.75rem;font-weight:800;
-  color:var(--crimson);line-height:1.1;margin-bottom:0.25rem;
-}
-.stat-label{
-  display:block;font-size:0.75rem;color:var(--text-light);
-  line-height:1.4;font-weight:500;
-}
-.stat-source-link{
-  display:block;text-align:center;font-size:0.75rem;color:var(--text-light);
-  margin-bottom:3rem;text-decoration:none;
-}
-.stat-source-link:hover{color:var(--primary);text-decoration:underline}
+      /* Stat Strip */
+      .stat-strip {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        max-width: 680px;
+        margin: 0 auto 0.75rem;
+      }
+      @media (max-width: 480px) {
+        .stat-strip {
+          grid-template-columns: 1fr;
+          gap: 0.75rem;
+        }
+      }
+      .stat-item {
+        background: #fff;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 1.25rem 1rem;
+        text-align: center;
+      }
+      .stat-num {
+        display: block;
+        font-size: 1.75rem;
+        font-weight: 800;
+        color: var(--crimson);
+        line-height: 1.1;
+        margin-bottom: 0.25rem;
+      }
+      .stat-label {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--text-light);
+        line-height: 1.4;
+        font-weight: 500;
+      }
+      .stat-source-link {
+        display: block;
+        text-align: center;
+        font-size: 0.75rem;
+        color: var(--text-light);
+        margin-bottom: 3rem;
+        text-decoration: none;
+      }
+      .stat-source-link:hover {
+        color: var(--primary);
+        text-decoration: underline;
+      }
 
-/* Section Headers */
-.section-header{text-align:center;margin-bottom:2rem}
-.section-header h2{
-  font-size:1.75rem;font-weight:700;letter-spacing:-0.02em;
-  margin-bottom:0.5rem;color:var(--text-dark);
-}
-.section-header p{color:var(--text-light);font-size:1rem}
+      /* Section Headers */
+      .section-header {
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+      .section-header h2 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.5rem;
+        color: var(--text-dark);
+      }
+      .section-header p {
+        color: var(--text-light);
+        font-size: 1rem;
+      }
 
-/* Why This Works */
-.why-section{
-  display:grid;grid-template-columns:1fr;gap:1.5rem;
-  max-width:900px;margin:0 auto 3rem;
-}
-@media(min-width:768px){.why-section{grid-template-columns:repeat(3,1fr)}}
-.why-item{text-align:left}
-.why-num{
-  display:block;font-size:0.75rem;font-weight:700;color:var(--primary);
-  letter-spacing:0.08em;margin-bottom:0.5rem;
-}
-.why-item h4{font-size:1.0625rem;font-weight:700;margin-bottom:0.375rem;color:var(--text-dark)}
-.why-item p{font-size:0.875rem;color:var(--text-light);line-height:1.55}
+      /* Why This Works */
+      .why-section {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        max-width: 900px;
+        margin: 0 auto 3rem;
+      }
+      @media (min-width: 768px) {
+        .why-section {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      .why-item {
+        text-align: left;
+      }
+      .why-num {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        color: var(--primary);
+        letter-spacing: 0.08em;
+        margin-bottom: 0.5rem;
+      }
+      .why-item h4 {
+        font-size: 1.0625rem;
+        font-weight: 700;
+        margin-bottom: 0.375rem;
+        color: var(--text-dark);
+      }
+      .why-item p {
+        font-size: 0.875rem;
+        color: var(--text-light);
+        line-height: 1.55;
+      }
 
-/* Daily BroCheck */
-.daily-card{
-  background:#fff;border-radius:var(--radius);
-  box-shadow:var(--shadow-md);
-  padding:2rem;margin:0 auto 3.5rem;max-width:640px;
-  text-align:center;
-}
-.daily-card-head{
-  display:flex;align-items:center;justify-content:center;gap:0.625rem;
-  margin-bottom:1.25rem;flex-wrap:wrap;
-}
-.daily-card h3{
-  font-size:1rem;font-weight:600;color:var(--text-light);
-  text-transform:uppercase;letter-spacing:0.06em;
-  margin-bottom:0;
-}
-.streak-badge{
-  font-size:0.75rem;font-weight:600;color:var(--primary);
-  background:var(--primary-light);padding:0.2rem 0.625rem;
-  border-radius:100px;
-}
-#dailyScript{
-  font-size:1.125rem;line-height:1.7;color:var(--text-dark);
-  min-height:5rem;display:flex;align-items:center;justify-content:center;
-  padding:1rem 0;margin-bottom:1.5rem;
-  transition:opacity 0.3s ease;
-}
-#dailyScript.placeholder{color:var(--text-light);font-style:italic}
-#dailyScript.fading{opacity:0}
-.daily-actions{display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap}
-.btn{
-  display:inline-flex;align-items:center;gap:0.5rem;
-  padding:0.75rem 1.5rem;border-radius:var(--radius-sm);
-  font-size:0.9375rem;font-weight:600;border:none;
-  cursor:pointer;transition:all var(--transition);
-  font-family:var(--font);line-height:1;text-decoration:none;
-}
-.btn-primary{
-  background:var(--primary);color:#fff;
-  box-shadow:0 2px 8px rgba(47,82,51,0.25);
-}
-.btn-primary:hover{background:#1e3a22;transform:translateY(-1px);box-shadow:0 4px 14px rgba(47,82,51,0.3)}
-.btn-primary:active{transform:translateY(0)}
-.btn-secondary{
-  background:var(--primary-light);color:var(--primary);
-}
-.btn-secondary:hover{background:#d8e8db}
-.btn-secondary:disabled{opacity:0.4;cursor:not-allowed;transform:none}
-.btn-outline{
-  background:transparent;color:var(--text-light);
-  border:1.5px solid #e2e8f0;
-}
-.btn-outline:hover{background:rgba(0,0,0,0.03);border-color:#cbd5e1}
+      /* Daily BroCheck */
+      .daily-card {
+        background: #fff;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-md);
+        padding: 2rem;
+        margin: 0 auto 3.5rem;
+        max-width: 640px;
+        text-align: center;
+      }
+      .daily-card-head {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.625rem;
+        margin-bottom: 1.25rem;
+        flex-wrap: wrap;
+      }
+      .daily-card h3 {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-light);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        margin-bottom: 0;
+      }
+      .streak-badge {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--primary);
+        background: var(--primary-light);
+        padding: 0.2rem 0.625rem;
+        border-radius: 100px;
+      }
+      #dailyScript {
+        font-size: 1.125rem;
+        line-height: 1.7;
+        color: var(--text-dark);
+        min-height: 5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem 0;
+        margin-bottom: 1.5rem;
+        transition: opacity 0.3s ease;
+      }
+      #dailyScript.placeholder {
+        color: var(--text-light);
+        font-style: italic;
+      }
+      #dailyScript.fading {
+        opacity: 0;
+      }
+      .daily-actions {
+        display: flex;
+        gap: 0.75rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.75rem 1.5rem;
+        border-radius: var(--radius-sm);
+        font-size: 0.9375rem;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        transition: all var(--transition);
+        font-family: var(--font);
+        line-height: 1;
+        text-decoration: none;
+      }
+      .btn-primary {
+        background: var(--primary);
+        color: #fff;
+        box-shadow: 0 2px 8px rgba(47, 82, 51, 0.25);
+      }
+      .btn-primary:hover {
+        background: #1e3a22;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 14px rgba(47, 82, 51, 0.3);
+      }
+      .btn-primary:active {
+        transform: translateY(0);
+      }
+      .btn-secondary {
+        background: var(--primary-light);
+        color: var(--primary);
+      }
+      .btn-secondary:hover {
+        background: #d8e8db;
+      }
+      .btn-secondary:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+        transform: none;
+      }
+      .btn-outline {
+        background: transparent;
+        color: var(--text-light);
+        border: 1.5px solid #e2e8f0;
+      }
+      .btn-outline:hover {
+        background: rgba(0, 0, 0, 0.03);
+        border-color: #cbd5e1;
+      }
 
-/* Filters */
-.filters{
-  display:flex;gap:0.5rem;justify-content:center;
-  margin-bottom:2rem;flex-wrap:wrap;
-}
-.pill{
-  padding:0.5rem 1.125rem;border-radius:100px;
-  border:1.5px solid #e2e8f0;background:transparent;
-  font-size:0.875rem;font-weight:500;color:var(--text-light);
-  cursor:pointer;transition:all var(--transition);
-  font-family:var(--font);white-space:nowrap;
-}
-.pill:hover{border-color:var(--primary);color:var(--primary)}
-.pill.active{
-  background:var(--primary);border-color:var(--primary);
-  color:#fff;box-shadow:0 2px 6px rgba(47,82,51,0.2);
-}
+      /* Filters */
+      .filters {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+        margin-bottom: 2rem;
+        flex-wrap: wrap;
+      }
+      .pill {
+        padding: 0.5rem 1.125rem;
+        border-radius: 100px;
+        border: 1.5px solid #e2e8f0;
+        background: transparent;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-light);
+        cursor: pointer;
+        transition: all var(--transition);
+        font-family: var(--font);
+        white-space: nowrap;
+      }
+      .pill:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+      }
+      .pill.active {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #fff;
+        box-shadow: 0 2px 6px rgba(47, 82, 51, 0.2);
+      }
 
-/* Grid */
-.grid{
-  display:grid;
-  grid-template-columns:1fr;
-  gap:1.25rem;
-  margin-bottom:3.5rem;
-}
-@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}}
+      /* Grid */
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        margin-bottom: 3.5rem;
+      }
+      @media (min-width: 640px) {
+        .grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (min-width: 1024px) {
+        .grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
 
-.card{
-  background:#fff;border-radius:var(--radius);
-  box-shadow:var(--shadow);border:1.5px solid transparent;
-  padding:1.5rem;display:flex;flex-direction:column;
-  transition:all var(--transition);
-}
-.card:hover{box-shadow:var(--shadow-md)}
-.card.flash{border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,82,51,0.12)}
-.card-tag{
-  display:inline-block;font-size:0.6875rem;font-weight:600;
-  text-transform:uppercase;letter-spacing:0.06em;
-  color:var(--primary);background:var(--primary-light);
-  padding:0.2rem 0.625rem;border-radius:100px;
-  margin-bottom:0.75rem;width:fit-content;
-}
-.card h4{font-size:1.0625rem;font-weight:700;margin-bottom:0.375rem;color:var(--text-dark)}
-.card p{font-size:0.875rem;color:var(--text-light);line-height:1.5;margin-bottom:1rem;flex:1}
-.script-box{
-  background:var(--bg);border:1px solid #e8e6df;
-  border-radius:var(--radius-sm);padding:0.875rem 1rem;
-  font-size:0.875rem;line-height:1.5;color:var(--text-dark);
-  cursor:pointer;position:relative;
-  transition:all var(--transition);
-  display:flex;align-items:flex-start;gap:0.75rem;
-}
-.script-box:hover{border-color:var(--primary);background:#f5f4ed}
-.script-box .script-text{flex:1}
-.script-box .copy-icon{
-  flex-shrink:0;color:var(--text-light);margin-top:1px;
-  transition:color var(--transition);
-}
-.script-box:hover .copy-icon{color:var(--primary)}
-.script-box .copy-icon.done{color:var(--primary)}
-.text-send-btn{
-  display:inline-flex;align-items:center;gap:0.375rem;
-  margin-top:0.625rem;background:none;border:none;
-  color:var(--text-light);font-size:0.8125rem;font-weight:600;
-  font-family:var(--font);cursor:pointer;padding:0.25rem 0;
-  transition:color var(--transition);
-}
-.text-send-btn:hover{color:var(--primary)}
+      .card {
+        background: #fff;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        border: 1.5px solid transparent;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        transition: all var(--transition);
+      }
+      .card:hover {
+        box-shadow: var(--shadow-md);
+      }
+      .card.flash {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(47, 82, 51, 0.12);
+      }
+      .card-tag {
+        display: inline-block;
+        font-size: 0.6875rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--primary);
+        background: var(--primary-light);
+        padding: 0.2rem 0.625rem;
+        border-radius: 100px;
+        margin-bottom: 0.75rem;
+        width: fit-content;
+      }
+      .card h4 {
+        font-size: 1.0625rem;
+        font-weight: 700;
+        margin-bottom: 0.375rem;
+        color: var(--text-dark);
+      }
+      .card p {
+        font-size: 0.875rem;
+        color: var(--text-light);
+        line-height: 1.5;
+        margin-bottom: 1rem;
+        flex: 1;
+      }
+      .script-box {
+        background: var(--bg);
+        border: 1px solid #e8e6df;
+        border-radius: var(--radius-sm);
+        padding: 0.875rem 1rem;
+        font-size: 0.875rem;
+        line-height: 1.5;
+        color: var(--text-dark);
+        cursor: pointer;
+        position: relative;
+        transition: all var(--transition);
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+      .script-box:hover {
+        border-color: var(--primary);
+        background: #f5f4ed;
+      }
+      .script-box .script-text {
+        flex: 1;
+      }
+      .script-box .copy-icon {
+        flex-shrink: 0;
+        color: var(--text-light);
+        margin-top: 1px;
+        transition: color var(--transition);
+      }
+      .script-box:hover .copy-icon {
+        color: var(--primary);
+      }
+      .script-box .copy-icon.done {
+        color: var(--primary);
+      }
+      .text-send-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.375rem;
+        margin-top: 0.625rem;
+        background: none;
+        border: none;
+        color: var(--text-light);
+        font-size: 0.8125rem;
+        font-weight: 600;
+        font-family: var(--font);
+        cursor: pointer;
+        padding: 0.25rem 0;
+        transition: color var(--transition);
+      }
+      .text-send-btn:hover {
+        color: var(--primary);
+      }
 
-/* Toast */
-.toast{
-  position:fixed;bottom:1.5rem;right:1.5rem;
-  background:var(--text-dark);color:#fff;
-  padding:0.875rem 1.25rem;border-radius:var(--radius-sm);
-  font-size:0.875rem;font-weight:500;line-height:1.4;
-  box-shadow:var(--shadow-lg);
-  z-index:999;pointer-events:none;
-  opacity:0;transform:translateY(1rem);
-  transition:all 0.35s cubic-bezier(0.22,1,0.36,1);
-  max-width:calc(100vw - 3rem);
-}
-.toast.show{opacity:1;transform:translateY(0)}
-.toast svg{display:inline;vertical-align:middle;margin-right:0.375rem}
+      /* Toast */
+      .toast {
+        position: fixed;
+        bottom: 1.5rem;
+        right: 1.5rem;
+        background: var(--text-dark);
+        color: #fff;
+        padding: 0.875rem 1.25rem;
+        border-radius: var(--radius-sm);
+        font-size: 0.875rem;
+        font-weight: 500;
+        line-height: 1.4;
+        box-shadow: var(--shadow-lg);
+        z-index: 999;
+        pointer-events: none;
+        opacity: 0;
+        transform: translateY(1rem);
+        transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        max-width: calc(100vw - 3rem);
+      }
+      .toast.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .toast svg {
+        display: inline;
+        vertical-align: middle;
+        margin-right: 0.375rem;
+      }
 
-/* Crisis */
-.crisis{
-  background:var(--crimson-bg);border-radius:var(--radius);
-  border:1.5px solid rgba(153,27,27,0.15);
-  padding:2rem;margin-bottom:2rem;
-}
-.crisis h3{
-  font-size:1.125rem;font-weight:600;color:var(--crimson);
-  margin-bottom:0.5rem;display:flex;align-items:center;gap:0.5rem;
-}
-.crisis > p{font-size:0.875rem;color:var(--crimson);margin-bottom:1.25rem;line-height:1.5;opacity:0.85}
-.crisis-grid{display:flex;flex-direction:column;gap:0.75rem}
-@media(min-width:640px){.crisis-grid{flex-direction:row}}
-.crisis-item{
-  background:#fff;border-radius:var(--radius-sm);
-  padding:1rem;flex:1;border:1px solid rgba(153,27,27,0.08);
-}
-.crisis-item .country{font-size:0.8125rem;font-weight:600;color:var(--text-dark);margin-bottom:0.25rem}
-.crisis-item .number{font-size:1.0625rem;font-weight:700;color:var(--crimson)}
-.crisis-item .note{font-size:0.75rem;color:var(--text-light);margin-top:0.125rem}
+      /* Crisis */
+      .crisis {
+        background: var(--crimson-bg);
+        border-radius: var(--radius);
+        border: 1.5px solid rgba(153, 27, 27, 0.15);
+        padding: 2rem;
+        margin-bottom: 2rem;
+      }
+      .crisis h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: var(--crimson);
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .crisis > p {
+        font-size: 0.875rem;
+        color: var(--crimson);
+        margin-bottom: 1.25rem;
+        line-height: 1.5;
+        opacity: 0.85;
+      }
+      .crisis-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      @media (min-width: 640px) {
+        .crisis-grid {
+          flex-direction: row;
+        }
+      }
+      .crisis-item {
+        background: #fff;
+        border-radius: var(--radius-sm);
+        padding: 1rem;
+        flex: 1;
+        border: 1px solid rgba(153, 27, 27, 0.08);
+      }
+      .crisis-item .country {
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 0.25rem;
+      }
+      .crisis-item .number {
+        font-size: 1.0625rem;
+        font-weight: 700;
+        color: var(--crimson);
+      }
+      .crisis-item .note {
+        font-size: 0.75rem;
+        color: var(--text-light);
+        margin-top: 0.125rem;
+      }
 
-/* Share */
-.share-section{text-align:center;margin-bottom:3rem}
-.share-section p{color:var(--text-light);font-size:0.9375rem;margin-bottom:1rem}
+      /* Share */
+      .share-section {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+      .share-section p {
+        color: var(--text-light);
+        font-size: 0.9375rem;
+        margin-bottom: 1rem;
+      }
 
-/* Footer */
-footer{
-  text-align:center;padding:2rem 0 3rem;
-  color:var(--text-light);font-size:0.8125rem;
-  border-top:1px solid rgba(0,0,0,0.05);
-}
-footer a{color:var(--primary);text-decoration:none}
-footer a:hover{text-decoration:underline}
+      /* Footer */
+      footer {
+        text-align: center;
+        padding: 2rem 0 3rem;
+        color: var(--text-light);
+        font-size: 0.8125rem;
+        border-top: 1px solid rgba(0, 0, 0, 0.05);
+      }
+      footer a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
 
-/* Hidden utility */
-.hidden{display:none!important}
+      /* Hidden utility */
+      .hidden {
+        display: none !important;
+      }
 
-@media (prefers-reduced-motion:reduce){
-  *{transition-duration:0.001ms!important;animation-duration:0.001ms!important;scroll-behavior:auto!important}
-}
-</style>
-</head>
-<body>
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition-duration: 0.001ms !important;
+          animation-duration: 0.001ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <a href="/" class="logo">brocheck<span>.in</span></a>
+        <div class="header-links">
+          <button class="tagline-badge" id="shareBtn" type="button">
+            share this ↗
+          </button>
+          <a href="data.html" class="tagline-badge">see the data →</a>
+          <a href="orgs.html" class="tagline-badge">organizations -></a>
+        </div>
+      </div>
+    </header>
 
-<header>
-  <div class="container">
-    <a href="/" class="logo">brocheck<span>.in</span></a>
-    <div class="header-links">
-      <button class="tagline-badge" id="shareBtn" type="button">share this ↗</button>
-      <a href="data.html" class="tagline-badge">see the data →</a>
-    </div>
-  </div>
-</header>
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <h1>Check In On <span>A Man In Your Life.</span></h1>
+          <p class="hero-sub">
+            One text can break the silence. Here are 20 concrete scripts to
+            check in on the men around you. No awkwardness required.
+          </p>
+          <div class="stats-module">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"
+              />
+              <line x1="12" y1="9" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+            <p>
+              <strong
+                >Men account for nearly 80% of all suicide deaths in the
+                US</strong
+              >, frequently hiding depression behind silence or forced
+              self-reliance. Sending one text creates a vital psychological
+              guardrail before things get dark.
+              <span class="src"
+                >Source:
+                <a
+                  href="https://www.cdc.gov/suicide/facts/data.html"
+                  target="_blank"
+                  rel="noopener"
+                  >CDC, 2024 data</a
+                ></span
+              >
+            </p>
+          </div>
+        </div>
+      </section>
 
-<main>
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <h1>Check In On <span>A Man In Your Life.</span></h1>
-      <p class="hero-sub">One text can break the silence. Here are 20 concrete scripts to check in on the men around you. No awkwardness required.</p>
-      <div class="stats-module">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <!-- Stats Strip -->
+      <section class="container">
+        <div class="stat-strip">
+          <div class="stat-item">
+            <span class="stat-num">~80%</span>
+            <span class="stat-label">of US suicide deaths are men</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">15%</span>
+            <span class="stat-label">of men have zero close friends</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">21%</span>
+            <span class="stat-label">receive weekly emotional support</span>
+          </div>
+        </div>
+        <a href="data.html" class="stat-source-link"
+          >See full sources and methodology →</a
+        >
+      </section>
+
+      <!-- Why This Works -->
+      <section class="container">
+        <div class="why-section">
+          <div class="why-item">
+            <span class="why-num">01</span>
+            <h4>Low activation energy</h4>
+            <p>
+              A pre-written script removes the "what do I even say" freeze that
+              stops most check-ins before they start.
+            </p>
+          </div>
+          <div class="why-item">
+            <span class="why-num">02</span>
+            <h4>It's reciprocal</h4>
+            <p>
+              Reaching out first tends to make the other person more likely to
+              reach back, especially when nobody has to go first.
+            </p>
+          </div>
+          <div class="why-item">
+            <span class="why-num">03</span>
+            <h4>Small beats perfect</h4>
+            <p>
+              One low-stakes text sent today does more than a deep, meaningful
+              conversation you keep planning for someday.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Daily BroCheck -->
+      <section>
+        <div class="container">
+          <div class="daily-card">
+            <div class="daily-card-head">
+              <h3>The Daily BroCheck</h3>
+              <span class="streak-badge" id="streakBadge"></span>
+            </div>
+            <div id="dailyScript" class="placeholder">
+              Hit generate for a random script to send right now.
+            </div>
+            <div class="daily-actions">
+              <button class="btn btn-primary" id="generateBtn" type="button">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="16 3 21 3 21 8" />
+                  <line x1="4" y1="20" x2="21" y2="3" />
+                  <polyline points="21 16 21 21 16 21" />
+                  <line x1="15" y1="15" x2="21" y2="21" />
+                  <line x1="4" y1="4" x2="9" y2="9" />
+                </svg>
+                Generate
+              </button>
+              <button
+                class="btn btn-secondary"
+                id="textDailyBtn"
+                type="button"
+                disabled
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                  />
+                </svg>
+                Text It
+              </button>
+              <button
+                class="btn btn-secondary"
+                id="copyDailyBtn"
+                type="button"
+                disabled
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path
+                    d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                  />
+                </svg>
+                Copy Text
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grid -->
+      <section>
+        <div class="container">
+          <div class="section-header">
+            <h2>All Scripts</h2>
+            <p>
+              Pick one that fits the moment and send it. No planning required.
+            </p>
+          </div>
+
+          <div
+            class="filters"
+            id="filters"
+            role="tablist"
+            aria-label="Filter scripts by category"
+          >
+            <button
+              class="pill active"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
+              type="button"
+            >
+              All
+            </button>
+            <button
+              class="pill"
+              data-filter="Quick Texts"
+              role="tab"
+              aria-selected="false"
+              type="button"
+            >
+              Quick Texts
+            </button>
+            <button
+              class="pill"
+              data-filter="Affirmations"
+              role="tab"
+              aria-selected="false"
+              type="button"
+            >
+              Affirmations
+            </button>
+            <button
+              class="pill"
+              data-filter="Action Over Isolation"
+              role="tab"
+              aria-selected="false"
+              type="button"
+            >
+              Action Over Isolation
+            </button>
+            <button
+              class="pill"
+              data-filter="Lowering The Guard"
+              role="tab"
+              aria-selected="false"
+              type="button"
+            >
+              Lowering The Guard
+            </button>
+          </div>
+
+          <div class="grid" id="grid" role="list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Share -->
+      <section class="container">
+        <div class="share-section">
+          <p>
+            Know someone who could use this? Passing it along counts as a
+            check-in too.
+          </p>
+          <button class="btn btn-outline" id="shareBtn2" type="button">
+            Share brocheck.in
+          </button>
+        </div>
+      </section>
+
+      <!-- Crisis Resources -->
+      <section>
+        <div class="container">
+          <div class="crisis">
+            <h3>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"
+                />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+              Need to talk? Reach out. It's strong to ask for help.
+            </h3>
+            <p>
+              If you or someone you know is going through a tough time, these
+              crisis lifelines are free, confidential, and available 24/7.
+            </p>
+            <div class="crisis-grid">
+              <div class="crisis-item">
+                <div class="country">US &amp; Canada</div>
+                <div class="number">Suicide &amp; Crisis Lifeline: 988</div>
+                <div class="note">Call or Text. Free · Confidential · 24/7</div>
+              </div>
+              <div class="crisis-item">
+                <div class="country">United Kingdom</div>
+                <div class="number">Samaritans: 116 123</div>
+                <div class="note">Call 116 123. Free · Confidential · 24/7</div>
+              </div>
+              <div class="crisis-item">
+                <div class="country">International</div>
+                <div class="number">findahelpline.com</div>
+                <div class="note">
+                  Global directory of crisis helplines by country
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
         <p>
-          <strong>Men account for nearly 80% of all suicide deaths in the US</strong>, frequently hiding depression behind silence or forced self-reliance. Sending one text creates a vital psychological guardrail before things get dark.
-          <span class="src">Source: <a href="https://www.cdc.gov/suicide/facts/data.html" target="_blank" rel="noopener">CDC, 2024 data</a></span>
+          <strong>brocheck.in</strong>: a public health intervention disguised
+          as a web app. <a href="data.html">See the data</a> ·
+          <a href="https://findahelpline.com" target="_blank" rel="noopener"
+            >Find help</a
+          >
+          if you need it. We're all in this together.
         </p>
       </div>
-    </div>
-  </section>
+    </footer>
 
-  <!-- Stats Strip -->
-  <section class="container">
-    <div class="stat-strip">
-      <div class="stat-item">
-        <span class="stat-num">~80%</span>
-        <span class="stat-label">of US suicide deaths are men</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">15%</span>
-        <span class="stat-label">of men have zero close friends</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-num">21%</span>
-        <span class="stat-label">receive weekly emotional support</span>
-      </div>
-    </div>
-    <a href="data.html" class="stat-source-link">See full sources and methodology →</a>
-  </section>
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Why This Works -->
-  <section class="container">
-    <div class="why-section">
-      <div class="why-item">
-        <span class="why-num">01</span>
-        <h4>Low activation energy</h4>
-        <p>A pre-written script removes the "what do I even say" freeze that stops most check-ins before they start.</p>
-      </div>
-      <div class="why-item">
-        <span class="why-num">02</span>
-        <h4>It's reciprocal</h4>
-        <p>Reaching out first tends to make the other person more likely to reach back, especially when nobody has to go first.</p>
-      </div>
-      <div class="why-item">
-        <span class="why-num">03</span>
-        <h4>Small beats perfect</h4>
-        <p>One low-stakes text sent today does more than a deep, meaningful conversation you keep planning for someday.</p>
-      </div>
-    </div>
-  </section>
+    <script>
+      const prompts = [
+        {
+          cat: "Quick Texts",
+          title: "The 'No Agenda' Text",
+          desc: "Send a text that explicitly demands zero logistics, planning, or energy from him.",
+          script:
+            "Hey man, no need to reply to this at all, just thinking about you. Hope your week is treating you well.",
+        },
+        {
+          cat: "Quick Texts",
+          title: "The Behind-the-Back Praise",
+          desc: "Tell him about a compliment you paid him when he wasn't in the room.",
+          script:
+            "Hey, I was talking to some people today and telling them how much I value your perspective on things. Just wanted to pass that along.",
+        },
+        {
+          cat: "Quick Texts",
+          title: "The Random Memory Share",
+          desc: "Remind him of a time he made you laugh or helped you survive a rough patch.",
+          script:
+            "That time we got stuck out in the pouring rain randomly popped into my head today. You made a miserable situation hilarious. Glad you're in my corner, brother.",
+        },
+        {
+          cat: "Quick Texts",
+          title: "The Pure Hype-Man",
+          desc: "Celebrate his success completely independent of what it means for anyone else.",
+          script:
+            "Just saw your update. I'm genuinely so pumped for you. You worked incredibly hard for this and you earned every bit of it.",
+        },
+        {
+          cat: "Quick Texts",
+          title: "The Niche Focus Share",
+          desc: "Send a quick note sharing a resource matching his exact hyper-fixations.",
+          script:
+            "Came across this today and immediately thought of your interest in [Topic]. Check it out when you get a breather.",
+        },
+        {
+          cat: "Affirmations",
+          title: "The Post-Banter Reset",
+          desc: "Right after a period of heavy roasting, break character to deliver an uncompromised truth.",
+          script:
+            "But seriously, jokes aside, I'm really proud of how you handled that tough situation earlier. You're a fundamentally good man.",
+        },
+        {
+          cat: "Affirmations",
+          title: "The Presence Compliment",
+          desc: "Acknowledge the positive impact his actual character has on your mental health.",
+          script:
+            "You're an incredible listener, man. I always feel a lot more grounded and lighter after we hang out and talk.",
+        },
+        {
+          cat: "Affirmations",
+          title: "The Worth Validation",
+          desc: "When he's beating himself up over a failure, remind him his value isn't his economic output.",
+          script:
+            "Hey, this setback doesn't change who you are. You're a phenomenally loyal friend, a great brother, and a good person. That's what actually matters.",
+        },
+        {
+          cat: "Affirmations",
+          title: "The Growth Acknowledgment",
+          desc: "Explicitly praise his emotional maturity or personal boundaries over status metrics.",
+          script:
+            "I've noticed how much more grounded you've become in handling your boundaries lately. It's awesome to witness.",
+        },
+        {
+          cat: "Affirmations",
+          title: "The De-Escalation Pact",
+          desc: "If you're both working towards a similar goal, explicitly kill competitive comparison.",
+          script:
+            "Hey, we don't need to compete on this. Let's pool our notes and help each other out. I want to see us both win.",
+        },
+        {
+          cat: "Action Over Isolation",
+          title: "The Specific Food Drop",
+          desc: "Don't ask 'do you need anything.' Make an executive decision to handle a basic need.",
+          script:
+            "I know things are chaotic right now. I'm dropping off takeout/UberEats for you tonight around 6:00. Do you want chicken or beef?",
+        },
+        {
+          cat: "Action Over Isolation",
+          title: "The Face-To-Face Shift",
+          desc: "Invite him to an activity where talking is the main event, rather than an accidental side effect.",
+          script:
+            "Let's grab a quiet coffee or a drink this week just to catch up properly. No loud spots or screens, just want to check in.",
+        },
+        {
+          cat: "Action Over Isolation",
+          title: "The Mundane Errand Share",
+          desc: "Take a boring everyday chore off his plate because you're already running it.",
+          script:
+            "I'm heading to the hardware store / grocery store in an hour. What can I pick up for you while I'm out to save you a trip?",
+        },
+        {
+          cat: "Action Over Isolation",
+          title: "The Physical Safety Anchor",
+          desc: "Transition past distant nods or quick handshakes into solid, reassuring physical greetings.",
+          script:
+            "Action step: Greet your friend with a warm, genuine full hug or a lingering, intentional handshake.",
+        },
+        {
+          cat: "Action Over Isolation",
+          title: "The Low-Pressure Exit",
+          desc: "Give him explicit permission to be exhausted or anti-social without guilt.",
+          script:
+            "Hey, if you're completely wiped out from work and just want to sit on the couch in silence or cancel tonight, zero pressure. Glad we're boys either way.",
+        },
+        {
+          cat: "Lowering The Guard",
+          title: "The First-Move Check-In",
+          desc: "Share a piece of your own current vulnerability first to prove the environment is safe.",
+          script:
+            "Honestly, I've been feeling pretty burnt out this week. How have you been holding up with your own mental space lately?",
+        },
+        {
+          cat: "Lowering The Guard",
+          title: "The Vulnerability Guardrail",
+          desc: "When he opens up about a struggle, validate his openness instead of offering quick logical fixes.",
+          script:
+            "Thank you for trusting me with that, man. That sounds incredibly heavy, and I'm really glad you told me.",
+        },
+        {
+          cat: "Lowering The Guard",
+          title: "The 2:00 AM Lifeline",
+          desc: "Explicitly lay down a safety net so he knows he doesn't have to carry heavy things alone.",
+          script:
+            "Hey, just wanted you to know that if things ever get genuinely heavy or dark, I'm a phone call away. 2 AM, doesn't matter. I mean it.",
+        },
+        {
+          cat: "Lowering The Guard",
+          title: "The Direct Appearance Boost",
+          desc: "Give a direct, sincere aesthetic compliment completely unlinked to physical performance or gym gains.",
+          script:
+            "That jacket looks great on you, man. Really sharp style choice.",
+        },
+        {
+          cat: "Lowering The Guard",
+          title: "The Unconditional Love",
+          desc: "Normalize saying the words directly without hiding behind ironic accents or jokes.",
+          script: "Love you, brother. Talk to you soon.",
+        },
+      ];
 
-  <!-- Daily BroCheck -->
-  <section>
-    <div class="container">
-      <div class="daily-card">
-        <div class="daily-card-head">
-          <h3>The Daily BroCheck</h3>
-          <span class="streak-badge" id="streakBadge"></span>
-        </div>
-        <div id="dailyScript" class="placeholder">Hit generate for a random script to send right now.</div>
-        <div class="daily-actions">
-          <button class="btn btn-primary" id="generateBtn" type="button">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
-            Generate
-          </button>
-          <button class="btn btn-secondary" id="textDailyBtn" type="button" disabled>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            Text It
-          </button>
-          <button class="btn btn-secondary" id="copyDailyBtn" type="button" disabled>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            Copy Text
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
+      const grid = document.getElementById("grid");
+      const filters = document.getElementById("filters");
+      const dailyScript = document.getElementById("dailyScript");
+      const generateBtn = document.getElementById("generateBtn");
+      const copyDailyBtn = document.getElementById("copyDailyBtn");
+      const toast = document.getElementById("toast");
 
-  <!-- Grid -->
-  <section>
-    <div class="container">
-      <div class="section-header">
-        <h2>All Scripts</h2>
-        <p>Pick one that fits the moment and send it. No planning required.</p>
-      </div>
+      let currentFilter = "all";
+      let lastGenerated = null;
+      let toastTimer = null;
 
-      <div class="filters" id="filters" role="tablist" aria-label="Filter scripts by category">
-        <button class="pill active" data-filter="all" role="tab" aria-selected="true" type="button">All</button>
-        <button class="pill" data-filter="Quick Texts" role="tab" aria-selected="false" type="button">Quick Texts</button>
-        <button class="pill" data-filter="Affirmations" role="tab" aria-selected="false" type="button">Affirmations</button>
-        <button class="pill" data-filter="Action Over Isolation" role="tab" aria-selected="false" type="button">Action Over Isolation</button>
-        <button class="pill" data-filter="Lowering The Guard" role="tab" aria-selected="false" type="button">Lowering The Guard</button>
-      </div>
-
-      <div class="grid" id="grid" role="list" aria-live="polite"></div>
-    </div>
-  </section>
-
-  <!-- Share -->
-  <section class="container">
-    <div class="share-section">
-      <p>Know someone who could use this? Passing it along counts as a check-in too.</p>
-      <button class="btn btn-outline" id="shareBtn2" type="button">Share brocheck.in</button>
-    </div>
-  </section>
-
-  <!-- Crisis Resources -->
-  <section>
-    <div class="container">
-      <div class="crisis">
-        <h3>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          Need to talk? Reach out. It's strong to ask for help.
-        </h3>
-        <p>If you or someone you know is going through a tough time, these crisis lifelines are free, confidential, and available 24/7.</p>
-        <div class="crisis-grid">
-          <div class="crisis-item">
-            <div class="country">US &amp; Canada</div>
-            <div class="number">Suicide &amp; Crisis Lifeline: 988</div>
-            <div class="note">Call or Text. Free · Confidential · 24/7</div>
-          </div>
-          <div class="crisis-item">
-            <div class="country">United Kingdom</div>
-            <div class="number">Samaritans: 116 123</div>
-            <div class="note">Call 116 123. Free · Confidential · 24/7</div>
-          </div>
-          <div class="crisis-item">
-            <div class="country">International</div>
-            <div class="number">findahelpline.com</div>
-            <div class="note">Global directory of crisis helplines by country</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container">
-    <p><strong>brocheck.in</strong>: a public health intervention disguised as a web app. <a href="data.html">See the data</a> · <a href="https://findahelpline.com" target="_blank" rel="noopener">Find help</a> if you need it. We're all in this together.</p>
-  </div>
-</footer>
-
-<!-- Toast -->
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script>
-const prompts=[
-  {cat:"Quick Texts",title:"The 'No Agenda' Text",desc:"Send a text that explicitly demands zero logistics, planning, or energy from him.",script:"Hey man, no need to reply to this at all, just thinking about you. Hope your week is treating you well."},
-  {cat:"Quick Texts",title:"The Behind-the-Back Praise",desc:"Tell him about a compliment you paid him when he wasn't in the room.",script:"Hey, I was talking to some people today and telling them how much I value your perspective on things. Just wanted to pass that along."},
-  {cat:"Quick Texts",title:"The Random Memory Share",desc:"Remind him of a time he made you laugh or helped you survive a rough patch.",script:"That time we got stuck out in the pouring rain randomly popped into my head today. You made a miserable situation hilarious. Glad you're in my corner, brother."},
-  {cat:"Quick Texts",title:"The Pure Hype-Man",desc:"Celebrate his success completely independent of what it means for anyone else.",script:"Just saw your update. I'm genuinely so pumped for you. You worked incredibly hard for this and you earned every bit of it."},
-  {cat:"Quick Texts",title:"The Niche Focus Share",desc:"Send a quick note sharing a resource matching his exact hyper-fixations.",script:"Came across this today and immediately thought of your interest in [Topic]. Check it out when you get a breather."},
-  {cat:"Affirmations",title:"The Post-Banter Reset",desc:"Right after a period of heavy roasting, break character to deliver an uncompromised truth.",script:"But seriously, jokes aside, I'm really proud of how you handled that tough situation earlier. You're a fundamentally good man."},
-  {cat:"Affirmations",title:"The Presence Compliment",desc:"Acknowledge the positive impact his actual character has on your mental health.",script:"You're an incredible listener, man. I always feel a lot more grounded and lighter after we hang out and talk."},
-  {cat:"Affirmations",title:"The Worth Validation",desc:"When he's beating himself up over a failure, remind him his value isn't his economic output.",script:"Hey, this setback doesn't change who you are. You're a phenomenally loyal friend, a great brother, and a good person. That's what actually matters."},
-  {cat:"Affirmations",title:"The Growth Acknowledgment",desc:"Explicitly praise his emotional maturity or personal boundaries over status metrics.",script:"I've noticed how much more grounded you've become in handling your boundaries lately. It's awesome to witness."},
-  {cat:"Affirmations",title:"The De-Escalation Pact",desc:"If you're both working towards a similar goal, explicitly kill competitive comparison.",script:"Hey, we don't need to compete on this. Let's pool our notes and help each other out. I want to see us both win."},
-  {cat:"Action Over Isolation",title:"The Specific Food Drop",desc:"Don't ask 'do you need anything.' Make an executive decision to handle a basic need.",script:"I know things are chaotic right now. I'm dropping off takeout/UberEats for you tonight around 6:00. Do you want chicken or beef?"},
-  {cat:"Action Over Isolation",title:"The Face-To-Face Shift",desc:"Invite him to an activity where talking is the main event, rather than an accidental side effect.",script:"Let's grab a quiet coffee or a drink this week just to catch up properly. No loud spots or screens, just want to check in."},
-  {cat:"Action Over Isolation",title:"The Mundane Errand Share",desc:"Take a boring everyday chore off his plate because you're already running it.",script:"I'm heading to the hardware store / grocery store in an hour. What can I pick up for you while I'm out to save you a trip?"},
-  {cat:"Action Over Isolation",title:"The Physical Safety Anchor",desc:"Transition past distant nods or quick handshakes into solid, reassuring physical greetings.",script:"Action step: Greet your friend with a warm, genuine full hug or a lingering, intentional handshake."},
-  {cat:"Action Over Isolation",title:"The Low-Pressure Exit",desc:"Give him explicit permission to be exhausted or anti-social without guilt.",script:"Hey, if you're completely wiped out from work and just want to sit on the couch in silence or cancel tonight, zero pressure. Glad we're boys either way."},
-  {cat:"Lowering The Guard",title:"The First-Move Check-In",desc:"Share a piece of your own current vulnerability first to prove the environment is safe.",script:"Honestly, I've been feeling pretty burnt out this week. How have you been holding up with your own mental space lately?"},
-  {cat:"Lowering The Guard",title:"The Vulnerability Guardrail",desc:"When he opens up about a struggle, validate his openness instead of offering quick logical fixes.",script:"Thank you for trusting me with that, man. That sounds incredibly heavy, and I'm really glad you told me."},
-  {cat:"Lowering The Guard",title:"The 2:00 AM Lifeline",desc:"Explicitly lay down a safety net so he knows he doesn't have to carry heavy things alone.",script:"Hey, just wanted you to know that if things ever get genuinely heavy or dark, I'm a phone call away. 2 AM, doesn't matter. I mean it."},
-  {cat:"Lowering The Guard",title:"The Direct Appearance Boost",desc:"Give a direct, sincere aesthetic compliment completely unlinked to physical performance or gym gains.",script:"That jacket looks great on you, man. Really sharp style choice."},
-  {cat:"Lowering The Guard",title:"The Unconditional Love",desc:"Normalize saying the words directly without hiding behind ironic accents or jokes.",script:"Love you, brother. Talk to you soon."}
-];
-
-const grid=document.getElementById('grid');
-const filters=document.getElementById('filters');
-const dailyScript=document.getElementById('dailyScript');
-const generateBtn=document.getElementById('generateBtn');
-const copyDailyBtn=document.getElementById('copyDailyBtn');
-const toast=document.getElementById('toast');
-
-let currentFilter='all';
-let lastGenerated=null;
-let toastTimer=null;
-
-function renderCards(filter){
-  const filtered=filter==='all'?prompts:prompts.filter(p=>p.cat===filter);
-  grid.innerHTML=filtered.map((p)=>`
+      function renderCards(filter) {
+        const filtered =
+          filter === "all" ? prompts : prompts.filter((p) => p.cat === filter);
+        grid.innerHTML = filtered
+          .map(
+            (p) => `
     <div class="card" role="listitem">
       <span class="card-tag">${p.cat}</span>
       <h4>${p.title}</h4>
@@ -560,177 +1210,196 @@ function renderCards(filter){
         Open in Messages
       </button>
     </div>
-  `).join('');
+  `,
+          )
+          .join("");
 
-  grid.querySelectorAll('.script-box').forEach(el=>{
-    el.addEventListener('click',e=>{
-      e.stopPropagation();
-      const card=el.closest('.card');
-      copyToClipboard(el.dataset.script,card,el);
-    });
-    el.addEventListener('keydown',e=>{
-      if(e.key==='Enter'||e.key===' '){
-        e.preventDefault();
-        const card=el.closest('.card');
-        copyToClipboard(el.dataset.script,card,el);
+        grid.querySelectorAll(".script-box").forEach((el) => {
+          el.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const card = el.closest(".card");
+            copyToClipboard(el.dataset.script, card, el);
+          });
+          el.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              const card = el.closest(".card");
+              copyToClipboard(el.dataset.script, card, el);
+            }
+          });
+        });
+
+        grid.querySelectorAll(".text-send-btn").forEach((btn) => {
+          btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openInMessages(btn.dataset.script);
+          });
+        });
       }
-    });
-  });
 
-  grid.querySelectorAll('.text-send-btn').forEach(btn=>{
-    btn.addEventListener('click',e=>{
-      e.stopPropagation();
-      openInMessages(btn.dataset.script);
-    });
-  });
-}
+      function openInMessages(text) {
+        const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+        const encoded = encodeURIComponent(text);
+        const url = isIOS ? `sms:&body=${encoded}` : `sms:?body=${encoded}`;
+        window.location.href = url;
+        recordCheckIn();
+      }
 
-function openInMessages(text){
-  const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent);
-  const encoded=encodeURIComponent(text);
-  const url=isIOS?`sms:&body=${encoded}`:`sms:?body=${encoded}`;
-  window.location.href=url;
-  recordCheckIn();
-}
+      /* Streak tracking, kept local to this browser only */
+      function todayStr() {
+        return new Date().toISOString().slice(0, 10);
+      }
+      function recordCheckIn() {
+        try {
+          const raw = localStorage.getItem("brocheckDates");
+          const dates = raw ? JSON.parse(raw) : [];
+          const today = todayStr();
+          if (!dates.includes(today)) {
+            dates.push(today);
+            localStorage.setItem("brocheckDates", JSON.stringify(dates));
+          }
+          renderStreak();
+        } catch (e) {
+          /* localStorage unavailable, skip silently */
+        }
+      }
+      function currentStreak() {
+        try {
+          const raw = localStorage.getItem("brocheckDates");
+          const dates = raw ? JSON.parse(raw) : [];
+          const set = new Set(dates);
+          let streak = 0;
+          let cursor = new Date();
+          while (set.has(cursor.toISOString().slice(0, 10))) {
+            streak++;
+            cursor.setDate(cursor.getDate() - 1);
+          }
+          return streak;
+        } catch (e) {
+          return 0;
+        }
+      }
+      function renderStreak() {
+        const badge = document.getElementById("streakBadge");
+        if (!badge) return;
+        const streak = currentStreak();
+        badge.textContent = streak > 0 ? `🔥 ${streak}-day streak` : "";
+      }
 
-/* Streak tracking, kept local to this browser only */
-function todayStr(){
-  return new Date().toISOString().slice(0,10);
-}
-function recordCheckIn(){
-  try{
-    const raw=localStorage.getItem('brocheckDates');
-    const dates=raw?JSON.parse(raw):[];
-    const today=todayStr();
-    if(!dates.includes(today)){
-      dates.push(today);
-      localStorage.setItem('brocheckDates',JSON.stringify(dates));
-    }
-    renderStreak();
-  }catch(e){/* localStorage unavailable, skip silently */}
-}
-function currentStreak(){
-  try{
-    const raw=localStorage.getItem('brocheckDates');
-    const dates=raw?JSON.parse(raw):[];
-    const set=new Set(dates);
-    let streak=0;
-    let cursor=new Date();
-    while(set.has(cursor.toISOString().slice(0,10))){
-      streak++;
-      cursor.setDate(cursor.getDate()-1);
-    }
-    return streak;
-  }catch(e){
-    return 0;
-  }
-}
-function renderStreak(){
-  const badge=document.getElementById('streakBadge');
-  if(!badge)return;
-  const streak=currentStreak();
-  badge.textContent=streak>0?`🔥 ${streak}-day streak`:'';
-}
+      function escapeAttr(s) {
+        return s
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
 
-function escapeAttr(s){
-  return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-}
+      function copyToClipboard(text, cardEl, scriptBoxEl) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+        if (cardEl) {
+          cardEl.classList.add("flash");
+          setTimeout(() => cardEl.classList.remove("flash"), 600);
+        }
+        if (scriptBoxEl) {
+          const icon = scriptBoxEl.querySelector(".copy-icon");
+          if (icon) {
+            icon.classList.add("done");
+            setTimeout(() => icon.classList.remove("done"), 1200);
+          }
+        }
+        recordCheckIn();
+        showToast();
+      }
 
-function copyToClipboard(text,cardEl,scriptBoxEl){
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).catch(()=>fallbackCopy(text));
-  }else{
-    fallbackCopy(text);
-  }
-  if(cardEl){
-    cardEl.classList.add('flash');
-    setTimeout(()=>cardEl.classList.remove('flash'),600);
-  }
-  if(scriptBoxEl){
-    const icon=scriptBoxEl.querySelector('.copy-icon');
-    if(icon){
-      icon.classList.add('done');
-      setTimeout(()=>icon.classList.remove('done'),1200);
-    }
-  }
-  recordCheckIn();
-  showToast();
-}
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+        } catch (e) {}
+        document.body.removeChild(ta);
+      }
 
-function fallbackCopy(text){
-  const ta=document.createElement('textarea');
-  ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
-  document.body.appendChild(ta);ta.select();
-  try{document.execCommand('copy')}catch(e){}
-  document.body.removeChild(ta);
-}
+      function showToast(msg) {
+        if (toastTimer) clearTimeout(toastTimer);
+        toast.innerHTML =
+          '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>' +
+          (msg || "Copied to clipboard! Go save a bro.");
+        toast.classList.add("show");
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 3000);
+      }
 
-function showToast(msg){
-  if(toastTimer)clearTimeout(toastTimer);
-  toast.innerHTML='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>'+(msg||'Copied to clipboard! Go save a bro.');
-  toast.classList.add('show');
-  toastTimer=setTimeout(()=>toast.classList.remove('show'),3000);
-}
+      const textDailyBtn = document.getElementById("textDailyBtn");
 
-const textDailyBtn=document.getElementById('textDailyBtn');
+      function generateRandom() {
+        const p = prompts[Math.floor(Math.random() * prompts.length)];
+        lastGenerated = p;
+        dailyScript.classList.add("fading");
+        setTimeout(() => {
+          dailyScript.textContent = '"' + p.script + '"';
+          dailyScript.classList.remove("placeholder", "fading");
+          copyDailyBtn.disabled = false;
+          textDailyBtn.disabled = false;
+        }, 300);
+      }
 
-function generateRandom(){
-  const p=prompts[Math.floor(Math.random()*prompts.length)];
-  lastGenerated=p;
-  dailyScript.classList.add('fading');
-  setTimeout(()=>{
-    dailyScript.textContent='"'+p.script+'"';
-    dailyScript.classList.remove('placeholder','fading');
-    copyDailyBtn.disabled=false;
-    textDailyBtn.disabled=false;
-  },300);
-}
+      generateBtn.addEventListener("click", generateRandom);
 
-generateBtn.addEventListener('click',generateRandom);
+      copyDailyBtn.addEventListener("click", () => {
+        if (lastGenerated) {
+          copyToClipboard(
+            lastGenerated.script,
+            dailyScript.closest(".daily-card"),
+          );
+        }
+      });
 
-copyDailyBtn.addEventListener('click',()=>{
-  if(lastGenerated){
-    copyToClipboard(lastGenerated.script,dailyScript.closest('.daily-card'));
-  }
-});
+      textDailyBtn.addEventListener("click", () => {
+        if (lastGenerated) {
+          openInMessages(lastGenerated.script);
+        }
+      });
 
-textDailyBtn.addEventListener('click',()=>{
-  if(lastGenerated){
-    openInMessages(lastGenerated.script);
-  }
-});
+      filters.addEventListener("click", (e) => {
+        const pill = e.target.closest(".pill");
+        if (!pill) return;
+        document.querySelectorAll(".pill").forEach((p) => {
+          p.classList.remove("active");
+          p.setAttribute("aria-selected", "false");
+        });
+        pill.classList.add("active");
+        pill.setAttribute("aria-selected", "true");
+        currentFilter = pill.dataset.filter;
+        renderCards(currentFilter);
+      });
 
-filters.addEventListener('click',e=>{
-  const pill=e.target.closest('.pill');
-  if(!pill)return;
-  document.querySelectorAll('.pill').forEach(p=>{
-    p.classList.remove('active');
-    p.setAttribute('aria-selected','false');
-  });
-  pill.classList.add('active');
-  pill.setAttribute('aria-selected','true');
-  currentFilter=pill.dataset.filter;
-  renderCards(currentFilter);
-});
+      function shareSite() {
+        const shareData = {
+          title: "brocheck.in",
+          text: "20 concrete scripts to check in on the men in your life.",
+          url: "https://brocheck.in/",
+        };
+        if (navigator.share) {
+          navigator.share(shareData).catch(() => {});
+        } else {
+          copyToClipboard(shareData.url, null, null);
+          showToast("Link copied. Send it to a friend.");
+        }
+      }
+      document.getElementById("shareBtn").addEventListener("click", shareSite);
+      document.getElementById("shareBtn2").addEventListener("click", shareSite);
 
-function shareSite(){
-  const shareData={
-    title:'brocheck.in',
-    text:'20 concrete scripts to check in on the men in your life.',
-    url:'https://brocheck.in/'
-  };
-  if(navigator.share){
-    navigator.share(shareData).catch(()=>{});
-  }else{
-    copyToClipboard(shareData.url,null,null);
-    showToast('Link copied. Send it to a friend.');
-  }
-}
-document.getElementById('shareBtn').addEventListener('click',shareSite);
-document.getElementById('shareBtn2').addEventListener('click',shareSite);
-
-renderCards('all');
-renderStreak();
-</script>
-</body>
+      renderCards("all");
+      renderStreak();
+    </script>
+  </body>
 </html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organizations & Charities | brocheck.in</title>
+<meta name="description" content="A short list of trustworthy organizations and charities focused on men's mental health, loneliness, and suicide prevention.">
+<meta name="theme-color" content="#2f5233">
+<link rel="canonical" href="https://brocheck.in/orgs.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5233'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial, sans-serif'%3E%F0%9F%A4%9D%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#faf9f6;--text-dark:#1e293b;--text-light:#64748b;
+  --primary:#2f5233;--primary-light:#edf4ee;
+  --crimson:#991b1b;--crimson-bg:#fef2f2;
+  --radius:12px;--radius-sm:8px;
+  --shadow:0 1px 3px rgba(0,0,0,0.06),0 1px 2px rgba(0,0,0,0.04);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;
+  --transition:200ms ease;
+}
+html{font-size:16px}
+body{font-family:var(--font);line-height:1.6;color:var(--text-dark);background:var(--bg);-webkit-font-smoothing:antialiased}
+.container{max-width:840px;margin:0 auto;padding:0 1.25rem}
+a:focus-visible,button:focus-visible{outline:2.5px solid var(--primary);outline-offset:2px}
+
+header{padding:1rem 0;border-bottom:1px solid rgba(0,0,0,0.05);background:rgba(250,249,246,0.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);position:sticky;top:0;z-index:50}
+header .container{max-width:1120px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.125rem;font-weight:700;color:var(--primary);letter-spacing:-0.01em;text-decoration:none}
+.logo span{color:var(--text-light);font-weight:400}
+.back-link{font-size:0.75rem;color:var(--text-light);background:rgba(0,0,0,0.04);padding:0.25rem 0.75rem;border-radius:100px;font-weight:500;text-decoration:none;transition:color var(--transition),background var(--transition)}
+.back-link:hover{color:var(--primary);background:rgba(47,82,51,0.08)}
+
+main{padding:3rem 0 4rem}
+h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:0.75rem}
+.intro{color:var(--text-light);font-size:1.0625rem;margin-bottom:2.5rem;max-width:600px}
+
+.section-title{font-size:1.25rem;font-weight:700;letter-spacing:-0.01em;margin:2.5rem 0 0.375rem;color:var(--text-dark)}
+.section-desc{color:var(--text-light);font-size:0.9375rem;margin-bottom:1.25rem;max-width:600px}
+
+.org-list{display:flex;flex-direction:column;gap:0.875rem}
+.org-card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.25rem 1.5rem;display:flex;align-items:flex-start;
+  justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.org-info{flex:1;min-width:220px}
+.org-name{font-size:1.0625rem;font-weight:700;margin-bottom:0.25rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap}
+.org-region{
+  font-size:0.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;
+  color:var(--primary);background:var(--primary-light);padding:0.15rem 0.5rem;border-radius:100px;
+}
+.org-desc{color:var(--text-light);font-size:0.9375rem}
+.org-link{
+  flex-shrink:0;align-self:center;display:inline-flex;align-items:center;gap:0.375rem;
+  padding:0.5rem 1rem;border-radius:var(--radius-sm);background:var(--primary-light);
+  color:var(--primary);font-size:0.875rem;font-weight:600;text-decoration:none;
+  transition:background var(--transition);white-space:nowrap;
+}
+.org-link:hover{background:#d8e8db}
+
+.crisis-band{
+  background:var(--crimson-bg);border:1.5px solid rgba(153,27,27,0.15);
+  border-radius:var(--radius);padding:1.5rem;margin-bottom:1rem;
+}
+.crisis-band h2{font-size:1.0625rem;font-weight:700;color:var(--crimson);margin-bottom:0.375rem}
+.crisis-band p{font-size:0.9375rem;color:var(--crimson);opacity:0.85;margin-bottom:1rem}
+.crisis-grid{display:flex;flex-direction:column;gap:0.75rem}
+@media(min-width:640px){.crisis-grid{flex-direction:row}}
+.crisis-item{background:#fff;border-radius:var(--radius-sm);padding:1rem;flex:1;border:1px solid rgba(153,27,27,0.08)}
+.crisis-item .country{font-size:0.8125rem;font-weight:600;color:var(--text-dark);margin-bottom:0.25rem}
+.crisis-item .number{font-size:1.0625rem;font-weight:700;color:var(--crimson)}
+.crisis-item .note{font-size:0.75rem;color:var(--text-light);margin-top:0.125rem}
+
+.disclaimer{background:var(--primary-light);border-radius:var(--radius);padding:1.5rem;margin-top:2.5rem}
+.disclaimer p{font-size:0.9375rem;color:var(--text-dark)}
+
+footer{text-align:center;padding:2rem 0 3rem;color:var(--text-light);font-size:0.8125rem;border-top:1px solid rgba(0,0,0,0.05)}
+footer a{color:var(--primary);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="/" class="logo">brocheck<span>.in</span></a>
+    <a href="/" class="back-link">back to scripts</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <h1>Organizations worth knowing about</h1>
+    <p class="intro">A text is a starting point, not a substitute for real support. If a check-in turns into a bigger conversation, these are places you or the person you're checking on can go next.</p>
+
+    <div class="crisis-band">
+      <h2>If someone is in danger right now</h2>
+      <p>These lines are free, confidential, and staffed 24 hours a day.</p>
+      <div class="crisis-grid">
+        <div class="crisis-item">
+          <div class="country">US &amp; Canada</div>
+          <div class="number">988 Suicide &amp; Crisis Lifeline</div>
+          <div class="note">Call or text 988</div>
+        </div>
+        <div class="crisis-item">
+          <div class="country">United Kingdom &amp; Ireland</div>
+          <div class="number">Samaritans</div>
+          <div class="note">Call 116 123, free and confidential</div>
+        </div>
+        <div class="crisis-item">
+          <div class="country">Anywhere else</div>
+          <div class="number">findahelpline.com</div>
+          <div class="note">Global directory of crisis lines by country</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Men's mental health & suicide prevention</h2>
+    <p class="section-desc">Organizations built specifically around how men tend to experience and talk about mental health.</p>
+    <div class="org-list">
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">HeadsUpGuys <span class="org-region">Global</span></div>
+          <div class="org-desc">A free, research-backed site from the University of British Columbia with self-checks, coping tools, and a directory of therapists who specialize in men's mental health.</div>
+        </div>
+        <a href="https://headsupguys.org/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">Man Therapy <span class="org-region">US</span></div>
+          <div class="org-desc">Uses humor and a fictional therapist character to make it easier for men to start thinking and talking about depression, anxiety, and suicide.</div>
+        </div>
+        <a href="https://mantherapy.org/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">Movember <span class="org-region">Global</span></div>
+          <div class="org-desc">Best known for the mustache campaign, but funds ongoing men's mental health and suicide prevention programs and research year round.</div>
+        </div>
+        <a href="https://us.movember.com/mens-health/mental-health" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">CALM, Campaign Against Living Miserably <span class="org-region">UK</span></div>
+          <div class="org-desc">Runs a free 24/7 helpline and webchat aimed at men, alongside campaigns that push back on the idea that men should tough things out alone.</div>
+        </div>
+        <a href="https://www.thecalmzone.net/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">MensLine Australia <span class="org-region">Australia</span></div>
+          <div class="org-desc">Free 24/7 phone and online counselling for men, covering everything from mental health to relationships and fatherhood.</div>
+        </div>
+        <a href="https://mensline.org.au/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">Community & peer support</h2>
+    <p class="section-desc">For building the kind of ongoing friendships this whole site is trying to encourage.</p>
+    <div class="org-list">
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">The ManKind Project <span class="org-region">Global</span></div>
+          <div class="org-desc">Runs peer-led men's groups and trainings focused on emotional honesty, accountability, and building close friendships between men.</div>
+        </div>
+        <a href="https://mankindproject.org/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">Men's Health Network <span class="org-region">US</span></div>
+          <div class="org-desc">A nonprofit clearinghouse for men's physical and mental health education, policy work, and awareness campaigns.</div>
+        </div>
+        <a href="https://www.menshealthnetwork.org/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">Finding a therapist</h2>
+    <p class="section-desc">If a friend is ready for something more structured than a conversation.</p>
+    <div class="org-list">
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">HeadsUpGuys Therapist Directory <span class="org-region">US, Canada, UK</span></div>
+          <div class="org-desc">A searchable directory of therapists who specifically work with men's mental health.</div>
+        </div>
+        <a href="https://headsupguys.org/find-help/therapist-directory/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+      <div class="org-card">
+        <div class="org-info">
+          <div class="org-name">Open Path Collective <span class="org-region">US</span></div>
+          <div class="org-desc">A nonprofit network offering in-office and online therapy at reduced rates, roughly $30 to $80 a session, for people without other affordable options.</div>
+        </div>
+        <a href="https://openpathcollective.org/" target="_blank" rel="noopener" class="org-link">Visit ↗</a>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <p>This is a short, non-exhaustive list, not a professional recommendation or endorsement of any single service over another. If you or someone you know is struggling, please also consider a doctor, a licensed therapist, or a trusted person in your life. Organizations and links may change over time, so it's worth double-checking a service is still active before relying on it in an emergency.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>brocheck.in</strong> &middot; <a href="/">Back to the scripts</a> &middot; <a href="/data.html">See the data</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
