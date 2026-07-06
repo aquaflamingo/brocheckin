@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Data — brocheck.in</title>
+<meta name="description" content="Sources and methodology behind the statistics on brocheck.in.">
+<meta name="theme-color" content="#2f5233">
+<link rel="canonical" href="https://brocheck.in/data.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5233'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial, sans-serif'%3E%F0%9F%A4%9D%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#faf9f6;--text-dark:#1e293b;--text-light:#64748b;
+  --primary:#2f5233;--primary-light:#edf4ee;
+  --crimson:#991b1b;--crimson-bg:#fef2f2;
+  --radius:12px;--radius-sm:8px;
+  --shadow:0 1px 3px rgba(0,0,0,0.06),0 1px 2px rgba(0,0,0,0.04);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;
+  --transition:200ms ease;
+}
+html{font-size:16px}
+body{font-family:var(--font);line-height:1.6;color:var(--text-dark);background:var(--bg);-webkit-font-smoothing:antialiased}
+.container{max-width:760px;margin:0 auto;padding:0 1.25rem}
+a:focus-visible,button:focus-visible{outline:2.5px solid var(--primary);outline-offset:2px}
+header{padding:1rem 0;border-bottom:1px solid rgba(0,0,0,0.05);background:rgba(250,249,246,0.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);position:sticky;top:0;z-index:50}
+header .container{max-width:1120px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.125rem;font-weight:700;color:var(--primary);letter-spacing:-0.01em;text-decoration:none}
+.logo span{color:var(--text-light);font-weight:400}
+.back-link{font-size:0.75rem;color:var(--text-light);background:rgba(0,0,0,0.04);padding:0.25rem 0.75rem;border-radius:100px;font-weight:500;text-decoration:none;transition:color var(--transition),background var(--transition)}
+.back-link:hover{color:var(--primary);background:rgba(47,82,51,0.08)}
+main{padding:3rem 0 4rem}
+h1{font-size:clamp(2rem,5vw,2.75rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:0.75rem}
+.intro{color:var(--text-light);font-size:1.0625rem;margin-bottom:2.5rem;max-width:600px}
+.stat-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.75rem;margin-bottom:1.5rem}
+.stat-card .num{font-size:2rem;font-weight:800;color:var(--crimson);line-height:1;margin-bottom:0.5rem}
+.stat-card h3{font-size:1.0625rem;font-weight:700;margin-bottom:0.5rem}
+.stat-card p{color:var(--text-light);font-size:0.9375rem;margin-bottom:0.75rem}
+.stat-card .source{font-size:0.8125rem;color:var(--text-dark);background:var(--primary-light);border-radius:var(--radius-sm);padding:0.75rem 1rem}
+.stat-card .source a{color:var(--primary);font-weight:600;text-decoration:none}
+.stat-card .source a:hover{text-decoration:underline}
+.stat-card .note{font-size:0.8125rem;color:var(--text-light);margin-top:0.75rem;padding-top:0.75rem;border-top:1px dashed #e2e8f0}
+.methodology{background:var(--primary-light);border-radius:var(--radius);padding:1.75rem;margin-top:2.5rem}
+.methodology h2{font-size:1.125rem;margin-bottom:0.75rem;color:var(--primary)}
+.methodology p{color:var(--text-dark);font-size:0.9375rem;margin-bottom:0.75rem}
+.methodology p:last-child{margin-bottom:0}
+footer{text-align:center;padding:2rem 0 3rem;color:var(--text-light);font-size:0.8125rem;border-top:1px solid rgba(0,0,0,0.05)}
+footer a{color:var(--primary);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <a href="/" class="logo">brocheck<span>.in</span></a>
+    <a href="/" class="back-link">← back to scripts</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <h1>Where the numbers come from</h1>
+    <p class="intro">brocheck.in leans on a few widely cited statistics to make the case for checking in on the men in your life. Here's exactly where each one comes from, so you can dig in yourself.</p>
+
+    <div class="stat-card">
+      <div class="num">~80%</div>
+      <h3>Men account for nearly 80% of US suicide deaths</h3>
+      <p>In 2024, 38,977 of the 48,824 suicide deaths recorded in the United States were men, roughly four times the rate among women. The gap has held steady for decades even though women report suicidal thoughts and attempts more often, a pattern researchers link partly to men using more lethal methods and being less likely to seek help beforehand.</p>
+      <div class="source">Source: <a href="https://www.cdc.gov/suicide/facts/data.html" target="_blank" rel="noopener">CDC, National Center for Injury Prevention and Control, 2024 data</a></div>
+    </div>
+
+    <div class="stat-card">
+      <div class="num">15%</div>
+      <h3>Of men report having zero close friends</h3>
+      <p>A 2021 national survey found the share of men with no close friends had climbed to 15%, up from just 3% in 1990, a fivefold jump. Single men fared worst, with roughly one in five reporting no close friends at all.</p>
+      <div class="source">Source: <a href="https://www.americansurveycenter.org/research/the-state-of-american-friendship-change-challenges-and-loss/" target="_blank" rel="noopener">Survey Center on American Life, "The State of American Friendship" (2021)</a></div>
+      <div class="note">Worth noting: a later 2024 follow-up put the "no close friends" figure for the general population at 17%, with men and women converging (17% vs. 16%). The friendship recession looks real for everyone, not just men, but men still report far less emotional support from the friends they do have (see below).</div>
+    </div>
+
+    <div class="stat-card">
+      <div class="num">21%</div>
+      <h3>Of men received emotional support from a friend in the past week</h3>
+      <p>The same survey found that only 21% of men said they'd received emotional support from a friend in the past week, compared to 41% of women, roughly half the rate. This gap in emotional connection, not just friend count, is a lot of what brocheck.in is trying to help close.</p>
+      <div class="source">Source: <a href="https://www.americansurveycenter.org/commentary/american-men-suffer-a-friendship-recession/" target="_blank" rel="noopener">Survey Center on American Life, "American Men Suffer a Friendship Recession" (2022)</a></div>
+    </div>
+
+    <div class="methodology">
+      <h2>A note on methodology</h2>
+      <p>These are the most-cited figures on this topic, but social science stats shift depending on survey design, year, and sample. Where newer data has meaningfully changed the picture, we've flagged it above instead of quietly using the more dramatic older number.</p>
+      <p>None of this is meant as clinical or diagnostic information. It's context for why a low-effort check-in text is worth sending. If you or someone you know is in crisis, please use the resources on the <a href="/">home page</a>.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>brocheck.in</strong> — <a href="/">Back to the scripts</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
